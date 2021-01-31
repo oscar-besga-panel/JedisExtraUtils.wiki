@@ -33,11 +33,12 @@ Also, you can put your critical section under a lamda on the ``underLock`` metho
 For two processes to use the same Lock, in the same or different JVM/servers/etc, you must use the same lock class and the same name; with the connection to the same redis server of course.
 
 As a basic example
-
+```java
 `JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`  
 `myJedisLock.lock();`   
 `// Critical code`  
 `myJedisLock.unlock();`  
+```
 
 Other way
 
