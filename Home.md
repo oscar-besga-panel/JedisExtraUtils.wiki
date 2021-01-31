@@ -4,7 +4,7 @@
 Basics of the library
 Mission and vision
 
-1 - Jedis locks
+1 - Jedis locks https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Locks
 
 2- Collections 
 
