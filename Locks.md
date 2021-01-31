@@ -48,7 +48,7 @@ Other way
 
 Also
 
-`JedisLockUtils.underLockTask(mockOfJedis.getJedis(), lockName,() -> {`  
+`JedisLockUtils.underLockTask(jedis, "myJedisLock",() -> {`  
     `// Critial code`  
 `});`  
 
