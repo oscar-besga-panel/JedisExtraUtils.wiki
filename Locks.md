@@ -28,6 +28,30 @@ Also, you can put your critical section under a lamda on the ``underLock`` metho
 
 ![alt text](https://github.com/oscar-besga-panel/InterruptingJedisLocks/blob/master/docs/JedisLock.png)
 
+##### How to use
+
+For two processes to use the same Lock, in the same or different JVM/servers/etc, you must use the same lock class and the same name; with the connection to the same redis server of course.
+
+As a basic example
+
+`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`
+`myJedisLock.lock();`
+`// Critical code`
+`myJedisLock.unlock();`
+
+Other way
+
+`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`
+`myJedisLock.underLock(() -> {`
+            `// Critical code`
+`});`
+
+Also
+
+`JedisLockUtils.underLockTask(mockOfJedis.getJedis(), lockName,() -> {`
+    `// Critial code`
+`});`
+
 
 
 ##### Rationale and example of use of an interruping lock:  
