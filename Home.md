@@ -8,7 +8,7 @@ Mission and vision
 
 2- Collections 
 
-3- POJO Mapper
+3- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper
 
 Tools used
 
