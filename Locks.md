@@ -6,6 +6,29 @@ It contains the next distributed synchronization classes:
 
 All classes have tests, unit and functional ones. You can test the latter ones by activating them and configuring your own redis server, to test that all the classes work properly in theory and practice.
 
+### Locks
+
+Here there is a basic Redis-Jedis based distributed lock implementation, that can lock a resource between threads and processes.
+
+Also, an interrupting lock is a Jedis based lock which interrupts the lock owner thread if the leasing time is out
+
+The basic interface is ``IJedisLock``, which all implemented locks must follow.  
+The basic implementation is ``JedisLock``, also other classes use this class.  
+The class ``Lock`` is the reimplementation of ``java.util.concurrent.locksLock`` with a ``JedisLock`` backend, if needed. It only can be generated from a JedisLock object.  
+  
+The ``AbstractInterruptingLock`` has the main code of an interrupting lock, and two implementing classes
+- ``InterruptingLockBase`` will create a new background thread to control the leasing time
+- ``InterruptingLockExecutor`` will use a ExecutorService to retrieve a  thread to control the leasing time
+
+Obviously, for a lock to be used between two or more independent threads or procesess, they must share the same name.  
+
+The ``IJedisLock`` interface is ``Closeable``, so you can use it in a try/catch with resources.  
+Also, you can put your critical section under a lamda on the ``underLock`` method, that will execute this code opening and closing the lock before/after.  
+``JedisLockUtils`` is a static shortcut to this method on a lock, in shake of simplicity.     
+
+![alt text](docs/JedisLock.png)
+
+
 
 ##### Rationale and example of use of an interruping lock:  
 
