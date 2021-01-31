@@ -34,23 +34,23 @@ For two processes to use the same Lock, in the same or different JVM/servers/etc
 
 As a basic example
 
-`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`
-`myJedisLock.lock();`
-`// Critical code`
-`myJedisLock.unlock();`
+`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`  
+`myJedisLock.lock();`   
+`// Critical code`  
+`myJedisLock.unlock();`  
 
 Other way
 
-`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`
-`myJedisLock.underLock(() -> {`
-            `// Critical code`
-`});`
+`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`   
+`myJedisLock.underLock(() -> {`  
+            `// Critical code`  
+`});`  
 
 Also
 
-`JedisLockUtils.underLockTask(mockOfJedis.getJedis(), lockName,() -> {`
-    `// Critial code`
-`});`
+`JedisLockUtils.underLockTask(mockOfJedis.getJedis(), lockName,() -> {`  
+    `// Critial code`  
+`});`  
 
 
 
