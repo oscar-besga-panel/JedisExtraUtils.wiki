@@ -34,25 +34,26 @@ For two processes to use the same Lock, in the same or different JVM/servers/etc
 
 As a basic example
 ```java
-`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`  
-`myJedisLock.lock();`   
-`// Critical code`  
-`myJedisLock.unlock();`  
+JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");
+myJedisLock.lock();
+// Critical code  
+myJedisLock.unlock();  
 ```
 
 Other way
-
-`JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");`   
-`myJedisLock.underLock(() -> {`  
-            `// Critical code`  
-`});`  
+```java
+JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");   
+myJedisLock.underLock(() -> {  
+        // Critical code  
+});  
+```
 
 Also
-
-`JedisLockUtils.underLockTask(jedis, "myJedisLock",() -> {`  
-    `// Critial code`  
-`});`  
-
+```java
+JedisLockUtils.underLockTask(jedis, "myJedisLock",() -> {  
+    // Critial code`  
+});
+```
 
 
 ##### Rationale and example of use of an interruping lock:  
