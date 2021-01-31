@@ -6,7 +6,7 @@ Mission and vision
 
 1 - Jedis locks https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Locks
 
-2- Collections 
+2- Collections https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Collections
 
 3- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper
 
