@@ -34,7 +34,7 @@ For two processes to use the same Lock, in the same or different JVM/servers/etc
 
 As a basic example
 ```java
-JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");
+JedisLock myJedisLock = new JedisLock(jedisPool, "myJedisLock");
 myJedisLock.lock();
 // Critical code  
 myJedisLock.unlock();  
@@ -42,7 +42,7 @@ myJedisLock.unlock();
 
 Other way
 ```java
-JedisLock myJedisLock = new JedisLock(jedis, "myJedisLock");   
+JedisLock myJedisLock = new JedisLock(jedisPool, "myJedisLock");   
 myJedisLock.underLock(() -> {  
         // Critical code  
 });  
@@ -50,7 +50,7 @@ myJedisLock.underLock(() -> {
 
 Also
 ```java
-JedisLockUtils.underLockTask(jedis, "myJedisLock",() -> {  
+JedisLockUtils.underLockTask(jedisPool, "myJedisLock",() -> {  
     // Critial code`  
 });
 ```
