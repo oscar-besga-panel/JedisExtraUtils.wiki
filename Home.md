@@ -13,9 +13,12 @@ Mission and vision
 Tests: mocks and functional ones https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Tests
 
 
-Future develops (or maybe not)
-4- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper
-5- Cache https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Cachex
+
+Future develops (or maybe not)  
+
+4- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper  
+
+5- Cache https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Cachex  
 
 
 Thanks
