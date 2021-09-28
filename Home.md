@@ -8,9 +8,14 @@ Mission and vision
 
 2- Collections https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Collections
 
-3- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper
-
+3- Iterators https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Iterators
 
 Tests: mocks and functional ones https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Tests
+
+
+Future develops (or maybe not)
+4- POJO Mapper https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper
+5- Cache https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Cachex
+
 
 Thanks
