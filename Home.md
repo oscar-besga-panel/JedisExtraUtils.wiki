@@ -1,8 +1,7 @@
 # Welcome to the InterruptingJedisLocks wiki
 
 
-Basics of the library
-Mission and vision
+## Basics of the library
 
 1- [Jedis locks](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Locks)
 
@@ -16,7 +15,7 @@ Tests: mocks and functional ones https://github.com/oscar-besga-panel/Interrupti
 
 
 
-Future develops (or maybe not)  
+## Future develops (or maybe not)  
 
 5- [POJO Mapper](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Mapper)
 
@@ -24,7 +23,7 @@ Future develops (or maybe not)
 
 7- [Lock notification](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/LockNotification)
 
-Project
+## Project
 
 6- [Project structure and compilation](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Project-structure-and-compilation)
 
