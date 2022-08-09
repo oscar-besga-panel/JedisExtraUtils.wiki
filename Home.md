@@ -28,4 +28,3 @@ Tests: mocks and functional ones https://github.com/oscar-besga-panel/Interrupti
 8- [Project structure and compilation](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Project-structure-and-compilation)
 
 
-Thanks
