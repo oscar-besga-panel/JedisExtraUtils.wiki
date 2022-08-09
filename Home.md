@@ -26,7 +26,7 @@ Future develops (or maybe not)
 
 Project
 
-6- Project structure and compilation
+6- [Project structure and compilation](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Project-structure-and-compilation)
 
 
 Thanks
