@@ -13,6 +13,10 @@
 
 5- [Project structure and compilation](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/Project-structure-and-compilation)
 
+6- [POJO Mapping](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/POJOMapping)
+
+. . .
+
 9- [Deprecadted](https://github.com/oscar-besga-panel/InterruptingJedisLocks/wiki/deprecated)
 
 
