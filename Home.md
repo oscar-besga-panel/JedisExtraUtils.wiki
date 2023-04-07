@@ -1,5 +1,6 @@
-# Welcome to the InterruptingJedisLocks wiki
+# Welcome to the Jedis Extra Utils wiki
 
+Formely known as _InterruptingJedisLocks_
 
 ### Basics of the library
 
